@@ -18,7 +18,8 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # Ubuntu 24.04, not ubuntu-latest: on 26.04 (Dec 2026) the old commonmarker gems (0.23.x) no longer compile.
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     env:
       JEKYLL_ENV: production

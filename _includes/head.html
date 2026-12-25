@@ -58,7 +58,16 @@
     {%- assign page_share_image = site.data.settings.podcast.client_website_URL | append: site.data.settings.share_image -%}
   {%- endif -%}
 
-  <title>{% if page.title %}{{ page.title }}{% else %}{{ site.data.settings.title }}{% endif %}</title>
+  {%- comment -%} The blog list's paging (jekyll-paginate-v2) gives the home page _config.yml's title ("Vyral Template");
+       show the site's own title there instead (page 2 on: "<site title> - page 2"). {%- endcomment -%}
+  {%- assign vs_title = page.title -%}
+  {%- if paginator and site.title and site.title != '' and site.data.settings.title and site.data.settings.title != '' -%}
+    {%- assign vs_paged = site.title | append: ' - page ' -%}
+    {%- if page.title == site.title or page.title contains vs_paged -%}
+      {%- assign vs_title = page.title | replace_first: site.title, site.data.settings.title -%}
+    {%- endif -%}
+  {%- endif -%}
+  <title>{% if vs_title %}{{ vs_title }}{% else %}{{ site.data.settings.title }}{% endif %}</title>
   <meta name="description" content="{{ page_desc | escape }}">
 
   {%- comment -%} Hidden posts (hidden: true) stay reachable but ask search engines not to index them. {%- endcomment -%}
@@ -108,7 +117,7 @@
   {% endif %}
 
   <!-- OPEN GRAPH: every tag describes and points at this page -->
-  <meta property="og:title" content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.data.settings.title | escape }}{% endif %}">
+  <meta property="og:title" content="{% if vs_title %}{{ vs_title | escape }}{% else %}{{ site.data.settings.title | escape }}{% endif %}">
   <meta property="og:description" content="{{ page_desc | escape }}">
   <meta property="og:url" content="{{ page_share_url }}">
   <meta property="og:image" content="{{ page_share_image }}">
@@ -134,7 +143,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta property="twitter:domain" content="{{ site.data.settings.podcast.client_website_URL | remove: 'https://' }}">
   <meta property="twitter:url" content="{{ page_share_url }}">
-  <meta name="twitter:title" content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.data.settings.title | escape }}{% endif %}">
+  <meta name="twitter:title" content="{% if vs_title %}{{ vs_title | escape }}{% else %}{{ site.data.settings.title | escape }}{% endif %}">
   <meta name="twitter:description" content="{{ page_desc | escape }}">
   <meta name="twitter:image" content="{{ page_share_image }}">
 
