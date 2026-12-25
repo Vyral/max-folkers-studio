@@ -3,19 +3,12 @@
 
 html
   font-size: 10px
+  overflow-x: hidden
 
 *
   box-sizing: border-box
   -webkit-font-smoothing: subpixel-antialiased
   -webkit-text-size-adjust: none
-
-::selection
-  text-shadow: none
-  background: $brand
-  color: $light-text
-
-.site-logo, h1.site-title
-  animation: 1s ease-in-out fadein
 
 .content-container, .post-container
   animation: 1s ease-in-out slideup
@@ -25,6 +18,8 @@ html
   animation: 1s ease-in-out slideup
 .navbar-andross-bottom
   animation: 1s ease-in-out fadein
+.bottom-cta
+  animation: 1s ease-in-out slideup
 .socials
   animation: 1s ease-in-out slideup
 
@@ -62,34 +57,18 @@ html
     -ms-transform: scale(1)
     opacity: 1
 
-// ::-webkit-scrollbar
-//  width: 12px
-//
-// //Pseudo ::scrollbar-button element
-// ::-webkit-scrollbar-button
-//   background: $brand
-//
-// //Pseudo ::scrollbar-corner element
-// ::-webkit-scrollbar-corner
-//   background: $brand
-//
-// //Pseudo ::scrollbar-thumb element
-// ::-webkit-scrollbar-thumb
-//   background: $brand
-//
-// //Pseudo ::scrollbar-track element
-// ::-webkit-scrollbar-track
-//   background: $footer-background
+
 
 body
   font-family: $bodyfont
   color: $theme-body-text
+  overflow-x: hidden
   margin: 0
   background: $theme-body-color
   animation: 1s ease-in-out fadein
 
 h1, h2, h3, h4, h5, h6
-  font-family: $headerfont
+  font-family: $headerfont !important
   font-weight: 200
   margin: 1rem 0
 
@@ -107,6 +86,19 @@ h5
 h6
   font-size: 1.5rem
 
+p
+  font-size: 18px
+
+ul
+  list-style: disc
+  padding-left: 3rem
+  list-style-position: inside
+
+ol
+  list-style: decimal
+  padding-left: 3rem
+  list-style-position: inside
+
 .left
   text-align: left
 
@@ -117,6 +109,9 @@ h6
   width: 100%
   max-width: $main-width
   margin: 0 auto
+
+.container-fluid
+  padding: 0 25px
 
 a
   color: $brand
@@ -141,6 +136,8 @@ a
   &:visited
     color: $light-text
 
+.whitespace
+  margin-top: 3rem
 
 .button-ghost
   @extend .button
@@ -158,15 +155,40 @@ a
     border-color: $brand-light
     color: $brand-light
 
+.legal-contact
+  p 
+    line-height: 1px !important
+
+.pr-10px
+  padding-right: 10px
+
+.px-15px
+  padding-left: 15px !important
+  padding-right: 15px !important
+
+.pl-10px
+  padding-left: 10px
+
+.pt-15px
+  padding-top: 15px
+
+.pb-30px
+  padding-bottom: 30px
+
+.mt-25px
+  margin-top: 25px
+
+.mt-8rem
+  margin-top: 8rem
+
 table
   tr, td
     border-bottom: 1px solid gray
     padding: 0.5rem
 
-
-// Guess what I do
 .hidden
   display: none
+
 // for screen readers
 .sr-only
   position: absolute
@@ -189,11 +211,26 @@ table
   background: red
   color: $light-text
 
-// .content-container
-//   background: $light-text
-//   border: 1px solid #cfcfcf
-//   border-radius: $button-radius
-//   transition: all .3s ease-in-out
-//   margin-top: 20px
-//   &:hover
-//     +shadow
+.sidebar-container
+  margin-top: 25px
+  padding-left: 0
+
+.device-only
+  display: none
+
+.desktop-only
+  display: block
+
+@media (max-width: 992px)
+  .sidebar-container  
+    padding-left: 0
+
+  .device-only
+    display: block
+
+  .desktop-only
+    display: none
+  
+@media (max-width: 480px)
+  .container-fluid
+    padding: 0 15px
