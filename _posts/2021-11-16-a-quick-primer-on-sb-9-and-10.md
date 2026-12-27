@@ -6,6 +6,8 @@ tags:
     - Market Update
     - Real Estate
 excerpt: Here’s a quick primer on the recently passed Senate bills 9 and 10.
+publish_as_a_podcast: true
+episode_description: Here’s a quick primer on the recently passed Senate bills 9 and 10.
 enclosure: https://vyralmarketing.s3.amazonaws.com/Max+Folkers/Recent+Legislation.mp4
 pullquote: Both SB-9 and SB-10 were made to address the housing shortage.
 enclosure_type: video/mp4

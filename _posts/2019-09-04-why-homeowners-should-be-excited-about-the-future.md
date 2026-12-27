@@ -8,6 +8,10 @@ tags:
 excerpt: >-
   Fall is here, which means it’s time to update you on what we saw from the San
   Diego real estate market this summer. Here’s what you need to know.
+publish_as_a_podcast: true
+episode_description: >-
+  Fall is here, which means it’s time to update you on what we saw from the San
+  Diego real estate market this summer. Here’s what you need to know.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Max+Folkers/Videos/2019/RSVP+For+Our+Event+-+San+Diego+Real+Estate+Agent.mp4
 pullquote: We typically see a bump in activity after Labor Day.

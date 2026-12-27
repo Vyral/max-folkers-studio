@@ -1,6 +1,8 @@
 ---
 youtube_code: rHB6xyLyFPA
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Bay Park is home and I have another great property! I recently listed 3855 Baker Street and I''m excited to show you!'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Max+Folkers/Videos/2018/New+Property+Available+in+Bay+Park+-+San+Diego+Real+Estate+Agent.mp4
 pullquote: The owners spared no expense in renovating everything.
 enclosure_type: video/mp4

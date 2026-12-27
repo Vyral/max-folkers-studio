@@ -6,6 +6,8 @@ tags:
   - Market Update
   - Real Estate
 excerpt: Buyer strategies suited for this crazy seller’s market we’re in.
+publish_as_a_podcast: true
+episode_description: Buyer strategies suited for this crazy seller’s market we’re in.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Max+Folkers/Strategies+As+A+Buyer+To+Get+Your+Offer+Accepted_Market+Update.mp4
 pullquote: >-

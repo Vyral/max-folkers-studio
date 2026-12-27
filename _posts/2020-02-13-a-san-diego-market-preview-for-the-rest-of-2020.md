@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   As we progress through 2020, buyer demand should increase and keep driving
   appreciation.
+publish_as_a_podcast: true
+episode_description: >-
+  As we progress through 2020, buyer demand should increase and keep driving
+  appreciation.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Max+Folkers/Videos/2020/How+Is+The+San+Diego+Market+Heading+Into+2020_.mp4
 pullquote: >-

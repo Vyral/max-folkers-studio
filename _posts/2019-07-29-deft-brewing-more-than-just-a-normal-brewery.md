@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   In addition to being a great brewery, Deft Brewing has turned into a thriving
   community meeting spot.
+publish_as_a_podcast: true
+episode_description: >-
+  In addition to being a great brewery, Deft Brewing has turned into a thriving
+  community meeting spot.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Max+Folkers/Videos/2019/The+Deft+Brewing+House+-+San+Diego+Real+Estate+Agent.mp4
 pullquote: >-

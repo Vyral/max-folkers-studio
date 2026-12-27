@@ -1,6 +1,8 @@
 ---
 youtube_code: 8qgPRVs8tWk
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'I just wanted to take a moment of your time to let you know about a fantastic new home that was just listed on the market. 3626 Lloyd Terrace is in one of my favorite areas of the city, and I recently sat down for an episode of “Smarter San Diego” to discuss it.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Max+Folkers/Videos/2018/List+It+Live+-+San+Diego+Real+Estate+Agent.mp4
 pullquote: The home has ample space for living and entertaining.
 enclosure_type: video/mp4

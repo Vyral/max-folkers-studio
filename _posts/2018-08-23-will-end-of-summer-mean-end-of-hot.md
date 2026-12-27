@@ -1,6 +1,8 @@
 ---
 youtube_code: O-7H7pD7gXs
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Our August weather is pretty hot, but is the real estate market beginning to cool down?'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Max+Folkers/Videos/2018/Is+The+Market+Cooling+Down+This+Summer%253F+-+San+Diego+Real+Estate+Agent.mp4
 pullquote: While early signs of a market cool down are appearing, no one can say what exactly the future may hold.
 enclosure_type: video/mp4

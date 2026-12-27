@@ -6,6 +6,10 @@ tags:
 excerpt: >-
   I’m sharing resources for if you’ve been financially impacted by the
   coronavirus.
+publish_as_a_podcast: true
+episode_description: >-
+  I’m sharing resources for if you’ve been financially impacted by the
+  coronavirus.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Max+Folkers/We+Have+Some+Resources+For+You.mp4
 pullquote:

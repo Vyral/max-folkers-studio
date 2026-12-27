@@ -7,6 +7,11 @@ excerpt: >-
   There’s a lot of creative solutions we’re employing to get deals done and
   deliver for our clients. Here are the latest numbers from our market and what
   to expect in real estate.
+publish_as_a_podcast: true
+episode_description: >-
+  There’s a lot of creative solutions we’re employing to get deals done and
+  deliver for our clients. Here are the latest numbers from our market and what
+  to expect in real estate.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Max+Folkers/The+Current+Market+Numbers.mp4
 pullquote:

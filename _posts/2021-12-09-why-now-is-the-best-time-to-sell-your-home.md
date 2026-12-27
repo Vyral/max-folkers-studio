@@ -6,6 +6,8 @@ tags:
   - Home Seller Tips
   - Real Estate
 excerpt: 'Here’s what you need to know about the state of our fantastic market. '
+publish_as_a_podcast: true
+episode_description: 'Here’s what you need to know about the state of our fantastic market. '
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Max+Folkers/Why+Now+Is+the+Absolute+Best+Time+To+Sell+A+House.mp4
 pullquote: If you sell now, you will have almost no competition in a very active market.

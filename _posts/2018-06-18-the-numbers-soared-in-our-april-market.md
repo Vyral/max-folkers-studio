@@ -1,6 +1,8 @@
 ---
 youtube_code: KKhZl01YKK4
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'We just received the latest San Diego market numbers from this past April, and we’ve reached some new highs in a few different categories.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Max+Folkers/Videos/2018/We+Have+Some+Exciting+Numbers+In+The+Market+-+San+Diego+Real+Estate+Agent.mp4
 pullquote: It will be interesting to see how our number of homes on the market evolves throughout the rest of the year.
 enclosure_type: video/mp4

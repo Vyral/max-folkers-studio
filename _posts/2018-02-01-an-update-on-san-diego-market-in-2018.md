@@ -1,6 +1,8 @@
 ---
 youtube_code: RVPy9JnUhZI
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Before we get too far into the new year, I wanted to reach out with a few updates for you. First, I want to tell you about how the real estate market fared in 2017 in San Diego. Then I have a special event to invite you to. Let’s start with a market wrap up from 2017.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Max+Folkers/Videos/2018/Join+Us+for+Our+Grand+Opening+-+San+Diego+Real+Estate+Agent.mp4
 pullquote: Join us this Saturday, February 3 from 12:00 p.m. to 4:00 p.m.
 enclosure_type: video/mp4
